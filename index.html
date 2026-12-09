@@ -289,6 +289,28 @@
   .svc-cure b{display:block;font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:1.05rem;margin-bottom:3px}
   .svc-quote-link{margin-top:auto;padding-top:18px;font-weight:600}
 
+  /* ---------- ceramic coating care guide ---------- */
+  .care-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media (max-width:860px){ .care-grid{grid-template-columns:1fr} }
+  .care-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px 24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .care-card.wide{grid-column:1/-1}
+  .care-card h3{font-size:1.62rem;margin-bottom:6px}
+  .care-card .care-lede{color:var(--ink-2);margin:0 0 6px;line-height:1.6}
+  .care-card .care-lede b{color:var(--ink)}
+  .care-label{font-family:"Barlow Condensed",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.07em;font-size:.95rem;color:var(--ink);margin:16px 0 8px}
+  .care-card ul{list-style:none;margin:0;padding:0}
+  .care-card ul li{padding:6px 0 6px 26px;position:relative;color:var(--ink-2);font-size:.99rem;line-height:1.55}
+  .care-card ul li b{color:var(--ink)}
+  .care-card ul.check li::before{content:"";position:absolute;left:2px;top:13px;width:12px;height:7px;border-left:3px solid var(--accent-bright);border-bottom:3px solid var(--accent-bright);transform:rotate(-45deg)}
+  .care-card ul.no li::before{content:"✕";position:absolute;left:2px;top:5px;font-weight:700;color:#c0392b;font-size:1rem;line-height:1}
+  @media (prefers-color-scheme: dark){ .care-card ul.no li::before{color:#ff8a7a} }
+  .care-dos{display:grid;grid-template-columns:1fr 1fr;gap:8px 30px}
+  @media (max-width:640px){ .care-dos{grid-template-columns:1fr} }
+  .care-callout{background:var(--warn-bg);color:var(--warn-ink);border-radius:10px;padding:14px 16px;font-size:.98rem;line-height:1.55;margin-top:16px}
+  .care-callout b{display:block;font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:1.05rem;margin-bottom:3px}
+  .care-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}
+  .care-note{color:var(--ink-3);font-size:.94rem;margin:16px 0 0}
+
   /* ---------- split feature rows ---------- */
   .split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
   @media (max-width:860px){ .split{grid-template-columns:1fr;gap:26px} }
@@ -678,6 +700,7 @@
       <a href="#visit">Visit Us</a>
       <a href="#quiz">Find Your Detail</a>
       <a href="#ceramic">Ceramic Coating</a>
+      <a href="#ceramic-care">Ceramic Care</a>
       <a href="#more">More Services</a>
       <a href="#classics">Classics</a>
       <a href="#semi">Semi Truck Paint</a>
@@ -1218,8 +1241,108 @@
           <div class="tier"><b>7-Year</b><span>Coating · $1,600</span><br /><span class="warranty">5-year warranty</span></div>
         </div>
         <p style="margin-top:22px">Tell us which tier you&rsquo;re interested in when you book, and we&rsquo;ll confirm the exact price for your vehicle at drop-off.</p>
-        <button class="btn btn-amber" type="button" data-book="ceramic">Book a Ceramic Coating</button>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <button class="btn btn-amber" type="button" data-book="ceramic">Book a Ceramic Coating</button>
+          <a class="btn btn-outline-light" href="#ceramic-care">How to Care for It</a>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <!-- CERAMIC COATING CARE GUIDE -->
+  <section class="section svc-section" id="ceramic-care">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Ceramic Coating Care</span>
+        <h2>How to maintain your ceramic coating</h2>
+        <p>This is the same guide we hand to every ceramic coating customer when they pick up their vehicle. A coating makes your ride easier to keep clean — dirt and water don&rsquo;t stick the way they do on bare paint — but it isn&rsquo;t maintenance-free. Follow this and that deep gloss and protection will last the full life of your coating.</p>
+      </div>
+
+      <div class="care-grid">
+
+        <article class="care-card">
+          <h3>The first 7 days</h3>
+          <p class="care-lede">Your vehicle stays with us for <b>3 days</b> so the coating gets a full <b>48 hours to cure</b> — but it keeps hardening during the first week at home. That first week matters most.</p>
+          <ul class="check">
+            <li><b>Don&rsquo;t wash it for 7 days.</b> No soap, no waterless wash, no quick detail spray while it finishes curing.</li>
+            <li><b>Keep it dry if you can.</b> If it rains or gets wet, gently blot it dry with a clean microfiber towel — don&rsquo;t wipe or scrub.</li>
+            <li><b>Don&rsquo;t park under trees.</b> Sap and bird droppings can mark a fresh coating while it&rsquo;s still hardening.</li>
+            <li><b>Keep sprinklers off it.</b> Hard water left to dry in the sun leaves mineral spots on a fresh coating.</li>
+            <li><b>No wax, sealant, or chemicals</b> on the paint during the first week — the coating needs nothing on top of it.</li>
+          </ul>
+          <div class="care-callout"><b>If something gets on it</b> Bird droppings, bugs, or sap in that first week? Don&rsquo;t scrub it off. Call or text us at <a href="tel:+19183299259">(918) 329-9259</a> and we&rsquo;ll tell you how to handle it safely.</div>
+        </article>
+
+        <article class="care-card">
+          <h3>How to wash it right</h3>
+          <p class="care-lede">Hand wash <b>every 1–2 weeks</b> if you can — a coated car washes faster because grime lets go easier. Regular washing is what keeps the beading and gloss strong.</p>
+          <ul class="check">
+            <li><b>Rinse first.</b> Knock loose dirt and grit off with water before anything touches the paint.</li>
+            <li><b>Use two buckets</b> — one with pH-neutral car soap, one with clean rinse water — and a soft microfiber mitt.</li>
+            <li><b>Wash top to bottom,</b> in the shade when you can, and do the wheels and rocker panels last with a separate mitt or brush.</li>
+            <li><b>Dry it every time</b> with a clean microfiber drying towel. Don&rsquo;t let hard water air-dry on the surface.</li>
+            <li><b>Use pH-neutral soap only.</b> It cleans without stripping or dulling the coating.</li>
+          </ul>
+          <div class="care-callout"><b>Don&rsquo;t want to hand wash it?</b> Bring it to us. A maintenance wash at the shop keeps your coating — and your warranty — in good shape.</div>
+        </article>
+
+        <article class="care-card wide">
+          <h3>Do&rsquo;s &amp; don&rsquo;ts</h3>
+          <p class="care-lede">Most coating damage we see doesn&rsquo;t come from driving — it comes from the wrong wash or the wrong product. Keep it simple:</p>
+          <div class="care-dos">
+            <div>
+              <p class="care-label">Do</p>
+              <ul class="check">
+                <li><b>Hand wash regularly</b> with pH-neutral soap and microfiber</li>
+                <li><b>Dry after every wash</b> — and after rain when you can</li>
+                <li><b>Remove bugs and droppings promptly</b> (see below)</li>
+                <li><b>Park in a garage or shade</b> when you have the choice</li>
+                <li><b>Come back once a year</b> for your maintenance visit</li>
+              </ul>
+            </div>
+            <div>
+              <p class="care-label">Don&rsquo;t</p>
+              <ul class="no">
+                <li><b>No automatic brush washes</b> — spinning brushes dull and swirl a coated car fast</li>
+                <li><b>No dish soap, degreasers, or harsh detergents</b> — they wear the coating down</li>
+                <li><b>Don&rsquo;t wax over it</b> — a coating doesn&rsquo;t need wax, and layering products mutes the slick finish</li>
+                <li><b>Don&rsquo;t scrub</b> dried bugs, sap, or droppings off dry paint</li>
+                <li><b>Don&rsquo;t use abrasive towels, sponges, or polishes</b> on the coating</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="care-card">
+          <h3>Bugs, bird droppings &amp; water spots</h3>
+          <p class="care-lede">A coating resists all three better than wax does — but nothing should bake on in the Oklahoma sun. The rule is simple: <b>sooner is always easier.</b></p>
+          <ul class="check">
+            <li><b>Bugs &amp; bird droppings:</b> Soak the spot with water or a damp microfiber towel for a few minutes to soften it, then lift it off gently. Never scrub it dry.</li>
+            <li><b>Tree sap:</b> Soften it the same way. If it won&rsquo;t budge, don&rsquo;t reach for solvents — bring it by the shop.</li>
+            <li><b>Water spots:</b> Fresh spots wash off with your regular hand wash. Dried mineral spots that won&rsquo;t wash off need a proper spot removal — we can handle that at your maintenance visit before they etch in.</li>
+          </ul>
+        </article>
+
+        <article class="care-card">
+          <h3>Your yearly maintenance visit</h3>
+          <p class="care-lede">Once a year, bring your coated vehicle back to the shop. It&rsquo;s how we keep the coating performing — and how we stay on top of your warranty.</p>
+          <ul class="check">
+            <li><b>Full hand wash &amp; decontamination</b> to remove what regular washing can&rsquo;t</li>
+            <li><b>Coating inspection</b> — we check the beading, gloss, and coverage panel by panel</li>
+            <li><b>Booster / topper applied</b> to refresh the slickness and water behavior</li>
+            <li><b>Water spots and problem areas addressed</b> before they become permanent</li>
+          </ul>
+          <p class="care-note">Between visits, if the water stops beading, the gloss looks flat, or spots won&rsquo;t wash off, don&rsquo;t wait for the year to be up — call us and we&rsquo;ll take a look.</p>
+        </article>
+
+      </div>
+
+      <div class="care-cta">
+        <a class="btn btn-amber" href="#book">Book a Maintenance Visit</a>
+        <a class="btn btn-ghost" href="tel:+19183299259">Call (918) 329-9259</a>
+        <a class="btn btn-ghost" href="sms:+19183299259">Text the Shop</a>
+      </div>
+      <p class="care-note">Clean Auto Details · 414 3rd Ave, Warner, OK · Mon–Fri 8 AM – 5 PM · Coatings: 2-year $800 · 5-year $1,200 · 7-year $1,600 — see <a href="#ceramic">ceramic coating tiers &amp; warranties</a>.</p>
     </div>
   </section>
 
@@ -1942,6 +2065,10 @@
           <p>Our 2-year coating comes with a 1-year warranty, the 5-year coating with a 3-year warranty, and the 7-year coating with a 5-year warranty. We&rsquo;ll go over the warranty details for your tier when you book.</p>
         </details>
         <details>
+          <summary>How do I take care of my ceramic coating?</summary>
+          <p>Don&rsquo;t wash it for the first <strong>7 days</strong>, then hand wash it regularly with <strong>pH-neutral soap</strong> and microfiber, dry it after every wash, skip automatic brush washes, and don&rsquo;t wax over it. Get bugs and bird droppings off promptly — soak them soft, never scrub them dry — and bring it back <strong>once a year</strong> for a maintenance visit so we can decontaminate it, inspect the coating, and apply a booster. The full guide we hand to coating customers is in our <a href="#ceramic-care">ceramic coating care section</a>.</p>
+        </details>
+        <details>
           <summary>Do you do work besides detailing?</summary>
           <p>Yes — custom bodywork and paint jobs, sound damping installs, headlight restoration, and more. Those are quoted individually, so call <a href="tel:+19183299259">(918) 329-9259</a> or add them to your booking request and tell us what you need.</p>
         </details>
@@ -1986,7 +2113,7 @@
             <li><b>Don&rsquo;t wax over it.</b> A coating doesn&rsquo;t need wax — and layering products on top can mute the slick finish you paid for.</li>
             <li><b>Get bird droppings and bug splatter off soon.</b> A coating resists them better than wax, but nothing should bake on in the Oklahoma sun.</li>
           </ul>
-          <p>Our coatings run 2, 5, and 7 years with written warranties — see the <a href="#ceramic">ceramic coating packages</a> for the tiers.</p>
+          <p>Our coatings run 2, 5, and 7 years with written warranties — see the <a href="#ceramic">ceramic coating packages</a> for the tiers, and the full <a href="#ceramic-care">ceramic coating care guide</a> we hand to every coating customer for the first-7-days rules, do&rsquo;s &amp; don&rsquo;ts, and yearly maintenance visit.</p>
         </article>
 
         <article class="tip-card">
